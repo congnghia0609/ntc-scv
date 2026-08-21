@@ -1,2 +1,4 @@
+
+
 # ntc-scv
-ntc-scv is dataset of blogs on website https://streetcodevn.com
+ntc-scv is a dataset of blogs on website https://streetcodevn.com
